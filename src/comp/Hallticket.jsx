@@ -14,7 +14,7 @@ const Hallticket = () => {
     let pdfref=useRef()
     useEffect(()=>{
       
-        axios.get(`mongodb+srv://Swethareddy:Swetha12@cluster0.64v5big.mongodb.net/?appName=Cluster0/search/${obj.state._id}`).then((res)=>{
+        axios.get(`https://resultportal1-backend-1.onrender.com//search/${obj.state._id}`).then((res)=>{
             setData(res.data[0])
            
         })

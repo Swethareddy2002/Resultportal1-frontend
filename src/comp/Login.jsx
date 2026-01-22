@@ -11,7 +11,7 @@ const Login = () => {
         setData({...data,[e.target.name]:e.target.value})
     }
     let login=()=>{
-        axios.post("mongodb+srv://Swethareddy:Swetha12@cluster0.64v5big.mongodb.net/?appName=Cluster0/login",data).then((res)=>{
+        axios.post("https://resultportal1-backend-1.onrender.com//login",data).then((res)=>{
             if(res.data.token!=undefined)
             {
                 obj.updstate(res.data)

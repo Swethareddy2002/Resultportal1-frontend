@@ -16,7 +16,7 @@ const Addres = () => {
             navigate("/")
         }
         else{
-          axios.get("mongodb+srv://Swethareddy:Swetha12@cluster0.64v5big.mongodb.net/?appName=Cluster0/gethno").then((res)=>{
+          axios.get("https://resultportal1-backend-1.onrender.com//gethno").then((res)=>{
             setArr(res.data)
           })
         }
@@ -25,7 +25,7 @@ const Addres = () => {
 
     let getdet=(e)=>{
       
-      axios.get(`mongodb+srv://Swethareddy:Swetha12@cluster0.64v5big.mongodb.net/?appName=Cluster0/getdet/${e.target.value}`).then((res)=>{
+      axios.get(`https://resultportal1-backend-1.onrender.com//getdet/${e.target.value}`).then((res)=>{
 
         setData(res.data[0])
         setMsg("")
@@ -40,7 +40,7 @@ const Addres = () => {
 
     }
     let updmarks=()=>{
-      axios.put("mongodb+srv://Swethareddy:Swetha12@cluster0.64v5big.mongodb.net/?appName=Cluster0/updmarks",{"_id":data._id,"marks":data.marks}).then((res)=>{
+      axios.put("https://resultportal1-backend-1.onrender.com//updmarks",{"_id":data._id,"marks":data.marks}).then((res)=>{
         setMsg(res.data.msg)
       })
     }

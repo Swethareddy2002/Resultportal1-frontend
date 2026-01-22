@@ -17,7 +17,7 @@ const Home = () => {
 
     },[])
     let search=()=>{
-      axios.get(`mongodb+srv://Swethareddy:Swetha12@cluster0.64v5big.mongodb.net/?appName=Cluster0/search/${data}`).then((res)=>{
+      axios.get(`https://resultportal1-backend-1.onrender.com//search/${data}`).then((res)=>{
         if(res.data.length==0)
         {
           setMsg("No record found check details")
