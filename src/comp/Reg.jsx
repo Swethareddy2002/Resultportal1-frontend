@@ -10,7 +10,7 @@ const Reg = () => {
   }
   let navigate=useNavigate()
   let add=()=>{
-    axios.post("https://resultportal1-backend-1.onrender.com//reg",data).then((res)=>{
+    axios.post("https://resultportal1-backend-1.onrender.com/reg",data).then((res)=>{
       if(res.data.msg=="account created")
       {
         navigate("/")

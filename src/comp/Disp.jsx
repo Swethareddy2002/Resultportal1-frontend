@@ -13,14 +13,14 @@ const Disp = () => {
     if (obj.state.token == "") {
       navigate("/");
     } else {
-      axios.get("https://resultportal1-backend-1.onrender.com//getdata").then((res) => {
+      axios.get("https://resultportal1-backend-1.onrender.com/getdata").then((res) => {
         setData(res.data);
         setf(false);
       });
     }
   }, [f1]);
   let del = (uid) => {
-    axios.delete(`https://resultportal1-backend-1.onrender.com//del/${uid}`).then(() => {
+    axios.delete(`https://resultportal1-backend-1.onrender.com/del/${uid}`).then(() => {
       setf1(!f1);
     });
   };

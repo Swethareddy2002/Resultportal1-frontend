@@ -16,7 +16,7 @@ const Addres = () => {
             navigate("/")
         }
         else{
-          axios.get("https://resultportal1-backend-1.onrender.com//gethno").then((res)=>{
+          axios.get("https://resultportal1-backend-1.onrender.com/gethno").then((res)=>{
             setArr(res.data)
           })
         }
@@ -25,7 +25,7 @@ const Addres = () => {
 
     let getdet=(e)=>{
       
-      axios.get(`https://resultportal1-backend-1.onrender.com//getdet/${e.target.value}`).then((res)=>{
+      axios.get(`https://resultportal1-backend-1.onrender.com/getdet/${e.target.value}`).then((res)=>{
 
         setData(res.data[0])
         setMsg("")
@@ -40,7 +40,7 @@ const Addres = () => {
 
     }
     let updmarks=()=>{
-      axios.put("https://resultportal1-backend-1.onrender.com//updmarks",{"_id":data._id,"marks":data.marks}).then((res)=>{
+      axios.put("https://resultportal1-backend-1.onrender.com/updmarks",{"_id":data._id,"marks":data.marks}).then((res)=>{
         setMsg(res.data.msg)
       })
     }

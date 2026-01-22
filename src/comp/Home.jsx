@@ -17,7 +17,7 @@ const Home = () => {
 
     },[])
     let search=()=>{
-      axios.get(`https://resultportal1-backend-1.onrender.com//search/${data}`).then((res)=>{
+      axios.get(`https://resultportal1-backend-1.onrender.com/search/${data}`).then((res)=>{
         if(res.data.length==0)
         {
           setMsg("No record found check details")
